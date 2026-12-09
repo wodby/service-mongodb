@@ -6,8 +6,8 @@ guidance: GUIDANCE.md
 
 options:
 - version: '8.0'
-  tag: 8.0.38-noble
-  digest: sha256:b68f7563557c06f67743c3b8387a4a43773134507bcb93bd991cf05409c7e88b
+  tag: 8.0.40-noble
+  digest: sha256:0383db8ebb6859be8b9e6bcfebb36b1e312cdcc12253fe2f66113d150d7dee00
   eol: '2029-10-31T00:00:00+00:00'
   default: true
 
